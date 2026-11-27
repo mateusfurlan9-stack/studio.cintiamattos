@@ -1,0 +1,6 @@
+{
+  "framework": null,
+  "buildCommand": "node scripts/build-vercel.mjs",
+  "outputDirectory": "dist",
+  "headers": [{"source": "/:path*", "headers": [{"key": "Cache-Control", "value": "no-store"}]}]
+}

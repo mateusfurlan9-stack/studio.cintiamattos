@@ -1,0 +1,39 @@
+PUBLICAÇÃO NA VERCEL
+Envie todos os arquivos desta pasta ao repositório e publique novamente.
+O vercel.json prepara a versão pública automaticamente.
+Na Vercel, o calendário mostra o expediente e permite solicitar um horário
+pelo WhatsApp. A profissional confirma a disponibilidade na conversa.
+Para reservas automáticas, bloqueios compartilhados e painel online,
+é necessário o servidor com banco e autenticação descrito abaixo.
+
+STUDIO CINTIA MATTOS PODOLOGIA
+
+PRÉVIA NO VSCODE
+1. Extraia o ZIP. Abra a pasta studio-cintia-mattos no VSCode.
+2. Com Node.js 24 instalado, rode npm run dev no terminal.
+3. Agenda pública — http://127.0.0.1:4173/
+4. Painel — http://127.0.0.1:4173/admin
+
+A prévia mantém um banco SQLite local e abre o painel com uma conta de teste.
+Use apenas dados fictícios para testar. O banco local não acompanha o ZIP.
+
+CONFIGURAÇÃO PARA ATENDIMENTO REAL
+• Hospede a API e o painel com um ambiente que injete as credenciais de
+  autenticação do ChatGPT de forma confiável (como o ambiente Sites usado
+  na agenda original), aplicando drizzle/0000_agenda.sql em um D1 novo
+  vinculado como DB. Configure ADMIN_BOOTSTRAP_EMAIL para o primeiro acesso.
+• Rode npm run build para gerar dist/server/index.js. Agenda, painel e API
+  são servidos pelo mesmo pacote. Aponte o domínio para o novo servidor.
+• Se usar outro domínio para o frontend público, configure PUBLIC_SITE_ORIGIN
+  no servidor com a origem exata. Um deploy estático na Vercel, sozinho,
+  não disponibiliza a API, o banco ou o login administrativo.
+• No painel, configure a chave Pix e defina a duração de Alongamento molde F1
+  e Pé e mão com esmaltação em gel. Os outros serviços já têm duração.
+• Confira o expediente e cadastre os bloqueios e reservas existentes antes
+  de divulgar o link. A disponibilidade desta agenda é independente da Tua Agenda.
+• O sinal segue o modelo anterior: 50%, com confirmação manual em até 2h
+  após a reserva. Pedidos vencidos liberam o horário. A agenda gera o link
+  do WhatsApp para o comprovante. Não envia lembretes automáticos.
+
+Fonte de serviços, preços e expediente:
+https://studiocintiamattospodologia.tuaagenda.app/
